@@ -34,7 +34,7 @@ export const pathways = [
 ];
 
 export const videos = [
-  { title: 'listen to God before it is too late! 7', age: 'Streamed 6 hours ago', id: 'FyLINqdK2j0' },
+  { title: 'listen to God before it is too late! 7', age: 'Streamed 11 hours ago', id: 'FyLINqdK2j0' },
   { title: 'Les quatres principes de la fondamentales de la vie chrétienne! 3', age: 'Streamed 1 week ago', id: 'CrE7x4cWFRI' },
   { title: 'Les quatres principes fondamentaux de la vie chretienne! 3', age: 'Streamed 1 week ago', id: 'fcsFyOEkpj8' },
   { title: 'Discipleship meeting! 10', age: 'Streamed 1 week ago', id: 'Ap5hOmOL2OI' },
