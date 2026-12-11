@@ -34,10 +34,10 @@ export const pathways = [
 ];
 
 export const videos = [
-  { title: 'Nuit de prière! 4', age: 'Streamed 4 hours ago', id: 'S3hLUlBnYM4' },
-  { title: 'Nuit de prière! 3', age: 'Streamed 16 hours ago', id: 'P39LeHEsRGQ' },
-  { title: 'Nuit de prière! 2', age: 'Streamed 1 day ago', id: '_spmAYkM6vk' },
-  { title: 'Les quatres principes fondamentaux de la vie chrétienne! 4', age: 'Streamed 1 day ago', id: 'EoS6JKfGeeo' },
+  { title: 'Nuit de prière! 4', age: 'Streamed 10 hours ago', id: 'S3hLUlBnYM4' },
+  { title: 'Nuit de prière! 3', age: 'Streamed 1 day ago', id: 'P39LeHEsRGQ' },
+  { title: 'Nuit de prière! 2', age: 'Streamed 2 days ago', id: '_spmAYkM6vk' },
+  { title: 'Les quatres principes fondamentaux de la vie chrétienne! 4', age: 'Streamed 2 days ago', id: 'EoS6JKfGeeo' },
 ];
 
 export const navItems = [
