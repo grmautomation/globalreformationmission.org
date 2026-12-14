@@ -34,10 +34,10 @@ export const pathways = [
 ];
 
 export const videos = [
-  { title: 'Recevoir le royaume de cieux comme un petit enfant! 5', age: 'Streamed 6 hours ago', id: 'p0J5NPhdCSM' },
-  { title: 'Listen to God today, before it is too late! 8', age: 'Streamed 9 hours ago', id: 'Iq7nlertJNU' },
-  { title: 'Nuit de prière! 5', age: 'Streamed 1 day ago', id: 'zRBqrx4Jstc' },
-  { title: 'Nuit de prière! 4', age: 'Streamed 2 days ago', id: 'S3hLUlBnYM4' },
+  { title: 'Nuit de prière! 6', age: 'Streamed less than an hour ago', id: 'EMRSA61ipgQ' },
+  { title: 'Recevoir le royaume de cieux comme un petit enfant! 5', age: 'Streamed 15 hours ago', id: 'p0J5NPhdCSM' },
+  { title: 'Listen to God today, before it is too late! 8', age: 'Streamed 18 hours ago', id: 'Iq7nlertJNU' },
+  { title: 'Nuit de prière! 5', age: 'Streamed 2 days ago', id: 'zRBqrx4Jstc' },
 ];
 
 export const navItems = [
