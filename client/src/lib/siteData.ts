@@ -34,10 +34,10 @@ export const pathways = [
 ];
 
 export const videos = [
-  { title: 'John 4! 1', age: 'Streamed less than an hour ago', id: 'qMoHxcflktI' },
-  { title: 'Nuit de prière! 10', age: 'Streamed less than an hour ago', id: '22XaJuo9JYk' },
+  { title: 'Recevoir le royaume de cieux comme un petit enfant! 6', age: 'Streamed less than an hour ago', id: '2myJHmRCoVw' },
+  { title: 'John 4! 1', age: 'Streamed 3 hours ago', id: 'qMoHxcflktI' },
+  { title: 'Nuit de prière! 10', age: 'Streamed 5 hours ago', id: '22XaJuo9JYk' },
   { title: 'Nuit de prière! 9', age: 'Streamed 2 days ago', id: 'oWhu71Afk_4' },
-  { title: 'Nuit de prière! 8', age: 'Streamed 2 days ago', id: 'SczRa9bjmIA' },
 ];
 
 export const navItems = [
