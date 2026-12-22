@@ -34,9 +34,9 @@ export const pathways = [
 ];
 
 export const videos = [
-  { title: 'Nuit de prière! 11', age: 'Streamed 4 hours ago', id: '6Z7glVWdug4' },
-  { title: 'Recevoir le royaume de cieux comme un petit enfant! 6', age: 'Streamed 20 hours ago', id: '2myJHmRCoVw' },
-  { title: 'John 4! 1', age: 'Streamed 23 hours ago', id: 'qMoHxcflktI' },
+  { title: 'Nuit de prière! 11', age: 'Streamed 12 hours ago', id: '6Z7glVWdug4' },
+  { title: 'Recevoir le royaume de cieux comme un petit enfant! 6', age: 'Streamed 1 day ago', id: '2myJHmRCoVw' },
+  { title: 'John 4! 1', age: 'Streamed 1 day ago', id: 'qMoHxcflktI' },
   { title: 'Nuit de prière! 10', age: 'Streamed 1 day ago', id: '22XaJuo9JYk' },
 ];
 
