@@ -36,7 +36,7 @@ export const pathways = [
 export const videos = [
   { title: 'Nuit de prière! 18', age: 'Streamed 1 day ago', id: 'MKVYbLgrN8c' },
   { title: 'Nuit de prière! 16', age: 'Streamed 3 days ago', id: 'kwW7TH74H8g' },
-  { title: 'John 4! 2', age: 'Streamed 3 days ago', id: 'k68CJCNNyjQ' },
+  { title: 'John 4! 2', age: 'Streamed 4 days ago', id: 'k68CJCNNyjQ' },
   { title: 'Nuit de prière! 15', age: 'Streamed 6 days ago', id: '9veRf0HGa8I' },
 ];
 
